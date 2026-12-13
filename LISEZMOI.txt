@@ -1,0 +1,14 @@
+Portfolio - Sokhna Mame Diarra Diop
+
+Structure :
+  index.html        page (structure HTML uniquement)
+  css/style.css     styles (thèmes clair/sombre, mise en page, menu burger, animations)
+  js/data.js        contenu : textes, parcours, chantiers, légendes des photos
+  js/main.js        logique : affichage, album automatique classé par catégories, visionneuse, thème
+  assets/img/       19 photos (photo-01.jpg à photo-19.jpg)
+  assets/video/     2 vidéos et leurs images d'aperçu
+
+Ouvrir : double-cliquer sur index.html.
+Mettre en ligne : envoyer tout le dossier chez l'hébergeur (Netlify, GitHub Pages...).
+Modifier un texte, une légende ou une photo : js/data.js
+Changer une couleur : variables en haut de css/style.css

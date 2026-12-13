@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>Sokhna Mame Diarra Diop – Portfolio génie civil</title>
+  <meta name="description" content="Portfolio professionnel d’une technicienne supérieure en génie civil à Dakar. On y découvre son parcours, ses chantiers (postes de contrôle des pêches, maisons de la jeunesse, villas, immeuble R+10), ses compétences et un album photo de terrain avec filtres et visionneuse. Palette beige, mode clair ou sombre.">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+
+  <!-- Navigation -->
+  <nav>
+    <div class="w">
+      <b>S. M. Diarra Diop</b>
+      <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="menu" id="menu">
+        <a href="#apropos">Profil</a>
+        <a href="#competences">Compétences</a>
+        <a href="#parcours">Parcours</a>
+        <a href="#projets">Chantiers</a>
+        <a href="#videos">Vidéos</a>
+        <a href="#album">Album</a>
+        <a href="#contact">Contact</a>
+        <button id="th" aria-label="Changer de thème">Thème</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Accueil -->
+  <header class="hero">
+    <div class="w">
+      <div class="ht">
+        <span class="role">Technicienne supérieure en génie civil</span>
+        <h1>Sokhna Mame Diarra Diop</h1>
+        <p>Je conduis des chantiers du bâtiment, de l’implantation à la livraison : gros œuvre, second œuvre, planning et suivi des équipes, à Dakar et dans les régions.</p>
+        <div class="cta">
+          <a class="btn p" href="#projets">Voir les chantiers</a>
+          <a class="btn" href="#videos">Regarder les vidéos</a>
+          <a class="btn" href="#contact">Me contacter</a>
+        </div>
+      </div>
+      <div class="pf">
+        <img id="hi" alt="Sokhna Mame Diarra Diop souriante, en gilet de chantier au bord d’un fleuve">
+        <b class="bd a">Cheffe de projet<br>SIS-SUARL</b>
+        <b class="bd c">Dakar, Sénégal</b>
+      </div>
+    </div>
+  </header>
+  <div class="hz"></div>
+
+  <!-- Profil -->
+  <section id="apropos">
+    <div class="w">
+      <div class="stats rv">
+        <div><b>9</b><span>expériences en entreprise et en cabinet</span></div>
+        <div><b>R+10</b><span>plus haut immeuble suivi, avec deux sous-sols</span></div>
+        <div><b>2020</b><span>début sur les chantiers</span></div>
+        <div><b>4</b><span>missions en cours</span></div>
+      </div>
+      <div class="grid2" style="margin-top:56px">
+        <div class="rv">
+          <h2>Profil</h2>
+          <p>Titulaire d’un BTS puis d’une licence en génie civil, j’interviens sur toute la chaîne d’un chantier : lecture des plans, métrés, plannings, approvisionnements, contrôle qualité et comptes rendus.</p>
+          <p>Je coordonne les sous-traitants, les bureaux d’études et les bureaux de contrôle, et je participe aux appels d’offres et au dimensionnement en béton armé.</p>
+        </div>
+        <div class="rv">
+          <h3>Domaines d’intervention</h3><ul class="chips" id="dom"></ul>
+          <h3 style="margin-top:28px">Logiciels</h3><ul class="chips" id="log"></ul>
+          <h3 style="margin-top:28px">Langues</h3>
+          <ul class="chips"><li>Français : courant</li><li>Anglais : intermédiaire</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Compétences -->
+  <section id="competences">
+    <div class="w">
+      <h2>Compétences</h2>
+      <p class="lead">Ce que j’apporte concrètement à un chantier.</p>
+      <div class="sk" id="sk"></div>
+    </div>
+  </section>
+
+  <!-- Parcours et formation -->
+  <section id="parcours">
+    <div class="w">
+      <h2>Parcours professionnel</h2>
+      <p class="lead">Du plus récent au plus ancien.</p>
+      <div class="tl" id="tl"></div>
+      <h3 style="margin-top:20px">Formation</h3>
+      <div class="sk" id="ed"></div>
+    </div>
+  </section>
+
+  <!-- Chantiers -->
+  <section id="projets">
+    <div class="w">
+      <h2>Chantiers</h2>
+      <p class="lead">Une sélection de projets que j’ai suivis ou dirigés. Cliquez sur une photo pour l’agrandir.</p>
+      <div class="pr" id="pr"></div>
+    </div>
+  </section>
+
+  <!-- Vidéos -->
+  <section id="videos">
+    <div class="w">
+      <h2>Sur le terrain en vidéo</h2>
+      <p class="lead">Deux moments de chantier : la préparation des coffrages et un lancement officiel de travaux.</p>
+      <div class="vd" id="vd"></div>
+    </div>
+  </section>
+
+  <!-- Album photo automatique -->
+  <section id="album">
+    <div class="w">
+      <h2>Album de terrain</h2>
+      <p class="lead">L’album se range tout seul : chaque photo ajoutée apparaît dans sa catégorie.</p>
+      <div class="bar" id="fl">
+        <span class="sp"></span>
+        <label class="btn" for="up" tabindex="0">Ajouter des photos</label>
+        <input id="up" type="file" accept="image/*" multiple hidden>
+      </div>
+      <div id="mas"></div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="w">
+      <div class="ct-top">
+        <div>
+          <h2>Travaillons ensemble</h2>
+          <p class="lead">Un projet de construction, de réhabilitation ou un suivi de chantier à confier ? Écrivez-moi ou appelez-moi. Attestations d’expérience et références de projets disponibles sur demande.</p>
+          <div class="cta">
+            <a class="btn p" href="tel:+221773409169">Appeler</a>
+            <a class="btn" href="https://wa.me/221773409169">WhatsApp</a>
+            <a class="btn" href="mailto:diopmamediarra611@gmail.com">Écrire un e-mail</a>
+          </div>
+        </div>
+        <div class="ct-serv">
+          <h3>Je peux vous accompagner sur</h3>
+          <ul>
+            <li>Conduite et suivi de travaux</li>
+            <li>Coordination des équipes et des sous-traitants</li>
+            <li>Métrés, décomptes et devis</li>
+            <li>Plans, études et appels d’offres</li>
+            <li>Contrôle qualité et rapports d’avancement</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="ct-grid">
+        <div class="ct-col">
+          <h3>Me joindre</h3>
+          <a class="ct-row" href="tel:+221773409169"><div><span>Téléphone</span><b>77 340 91 69</b></div><i>›</i></a>
+          <a class="ct-row" href="mailto:diopmamediarra611@gmail.com"><div><span>E-mail</span><b>diopmamediarra611@gmail.com</b></div><i>›</i></a>
+          <a class="ct-row" href="https://wa.me/221773409169"><div><span>WhatsApp</span><b>Envoyer un message</b></div><i>›</i></a>
+        </div>
+        <div class="ct-col">
+          <h3>Où me trouver</h3>
+          <a class="ct-row" href="https://www.google.com/maps/search/?api=1&query=Hann+Mariste+Dakar" target="_blank" rel="noopener"><div><span>Adresse principale</span><b>Hann-Mariste, Dakar</b></div><i>›</i></a>
+          <a class="ct-row" href="https://www.google.com/maps/search/?api=1&query=Cit%C3%A9+Soprim+extension+Rue+PO-183+Dakar" target="_blank" rel="noopener"><div><span>Autre adresse</span><b>Cité Soprim extension, Rue PO-183, Dakar</b></div><i>›</i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer><div class="w">© 2026 Sokhna Mame Diarra Diop</div></footer>
+
+  <!-- Visionneuse photo -->
+  <div class="lb" id="lb" role="dialog" aria-label="Visionneuse">
+    <button class="x" id="lx">Fermer</button>
+    <button class="pv" id="lp" aria-label="Précédente">‹</button>
+    <img id="li" alt="">
+    <button class="nx" id="ln" aria-label="Suivante">›</button>
+    <p id="lc"></p>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
